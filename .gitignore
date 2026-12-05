@@ -1,0 +1,24 @@
+# Virtual Environment & Python Bytecode
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large Raw Datasets & Heavy Embedding Caches (Do not push >100MB files to GitHub)
+data/raw/
+data/processed/
+data/embeddings_cache/
+data/results/test_predictions.csv
+
+# Keep lightweight summary tables & thesis charts in Git!
+!data/results/benchmark_metrics.csv
+!data/results/ir_ranking_metrics.csv
+!data/results/unpaired_linkedin_kaggle_metrics.csv
+!data/results/figures/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+logs/

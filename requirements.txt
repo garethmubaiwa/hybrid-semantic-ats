@@ -1,0 +1,19 @@
+# Core Data Handling
+pandas>=2.2.0
+numpy>=2.0.0
+datasets>=3.0.0
+kagglehub>=0.3.0
+
+# Traditional Lexical ATS (Baseline)
+scikit-learn>=1.5.0
+rank-bm25>=0.2.2
+
+# Semantic & Hybrid AI Models
+sentence-transformers>=3.2.0
+transformers>=4.45.0
+
+# Evaluation, Visualization & Demo UI
+matplotlib>=3.9.0
+seaborn>=0.13.2
+streamlit>=1.39.0
+pytest>=8.3.0
