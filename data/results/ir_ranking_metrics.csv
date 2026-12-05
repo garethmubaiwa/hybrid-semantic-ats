@@ -1,0 +1,3 @@
+model,MRR,Precision@5 (Good Fit),Precision@5 (Any Fit),nDCG@5,nDCG@10
+Lexical TF-IDF,0.2,0.2,0.6,0.5444,0.5444
+Proposed Angle A Hybrid,1.0,0.2,0.6,1.0,1.0

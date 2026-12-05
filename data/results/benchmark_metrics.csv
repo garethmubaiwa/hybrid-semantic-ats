@@ -1,0 +1,9 @@
+model,spearman_rho,roc_auc,f1_score,accuracy,mean_no_fit,mean_potential_fit,mean_good_fit
+Lexical TF-IDF (Unigram+Bigram),0.1495,0.557,0.2838,0.6271,0.0439,0.0527,0.0522
+Lexical Okapi BM25,0.191,0.6215,0.2948,0.6327,0.3069,0.3508,0.4036
+Semantic SBERT (all-MiniLM-L6-v2),0.0891,0.5,0.2336,0.6009,0.3657,0.4093,0.3852
+HR-Domain Transformer (JobBERT-v3),0.0363,0.4687,0.2074,0.5873,0.2084,0.2614,0.209
+Dual-Semantic (MiniLM + JobBERT-v3),0.0648,0.4787,0.2249,0.5964,0.287,0.3353,0.2971
+Unsupervised Hybrid RRF (BM25 + SBERT + CrossEnc),0.1566,0.5529,0.2926,0.6316,0.3991,0.5061,0.485
+Domain-Adapted Transformer (Dual-Window SBERT),0.3127,0.6732,0.417,0.6964,0.1483,0.2443,0.3226
+Proposed Angle A: Hybrid Neural ATS (Full Pipeline),0.3223,0.6815,0.4192,0.6976,0.1687,0.2485,0.3049
