@@ -1,4 +1,4 @@
-# Hybrid Semantic Resume–Job Matcher (Neural ATS)
+# Hybrid Semantic Resume–Job Matcher (Neural ATS) - Thesis Project
 
 > **A CPU-friendly, two-tier hybrid semantic Applicant Tracking System (ATS) that ranks resumes against job descriptions by combining domain-adapted Transformer embeddings, lexical matching, and Cross-Encoder re-ranking.**
 
